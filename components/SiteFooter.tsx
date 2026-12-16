@@ -38,9 +38,6 @@ export default function SiteFooter() {
               <Link href="/submit" className="hover:text-ink">
                 Submit a price
               </Link>
-              <Link href="/donate" className="hover:text-ink">
-                Tip Jar
-              </Link>
             </nav>
         </div>
         <p className="mt-8 text-xs text-neutral-400">
