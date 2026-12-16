@@ -31,7 +31,7 @@ export const siteConfig = {
   regionLongName: "Raleigh-Durham Triangle, North Carolina",
 
   /** Report categories. Keep in sync with the DB check constraint in 0001_init.sql. */
-  categories: ["HVAC", "Plumbing", "Electrical", "Roofing", "Windows & Doors", "Painting", "Flooring", "Landscaping", "Fencing", "Tree Service", "Pools", "Septic Systems", "Garage Doors", "Crawl Spaces", "Gutter Guards", "Chimneys", "Garage Floors", "Concrete", "Cleaning", "Nanny", "Lawn Care", "Remodeling", "Trash/Recycling", "Handyman/Other"] as const,
+  categories: ["HVAC", "Plumbing", "Electrical", "Roofing", "Windows & Doors", "Painting", "Flooring", "Landscaping", "Fencing", "Tree Service", "Pools", "Septic Systems", "Garage Doors", "Crawl Spaces", "Gutter Guards", "Chimneys", "Garage Floors", "Concrete", "Cleaning", "Nanny", "Lawn Care", "Remodeling", "Trash/Recycling", "Wildlife/Pest", "Handyman/Other"] as const,
 
   /**
    * Per-category intro copy for the category pages (Oct 28, 2026 SEO;
@@ -226,6 +226,14 @@ export const siteConfig = {
         "Pickup frequency, bin or dumpster size, volume and weight of material, and whether items need special handling drive the price.",
       guide:
         "Trash and recycling service in the Triangle varies by provider and by whether pickup is municipal, HOA-arranged, or private — and junk removal and dumpster rental are priced differently again. A good quote states the pickup frequency, bin size, and what materials are accepted or excluded, and for dumpsters, the rental period and weight allowance. Ask about fees for overweight loads, extra pickups, and items that need special handling.",
+    },
+    "Wildlife/Pest": {
+      about:
+        "Wildlife removal and exclusion, pest control, attic and crawl-space cleanup, and sealing entry points.",
+      drivers:
+        "Species and colony size, number of entry points, roof or attic access, and whether cleanup, sanitation, or insulation work is included drive the price.",
+      guide:
+        "Wildlife and pest work in the Triangle often combines removal with prevention: identifying how animals or insects are getting in, sealing those entry points, and cleaning up what they leave behind. A good quote separates inspection, exclusion or treatment, cleanup, and any insulation or repair work, and says what follow-up visits or warranty are included. For bats and other protected wildlife, ask about licensing, humane one-way exclusion methods, and seasonal timing, since some work cannot be done while young animals are present.",
     },
     "Handyman/Other": {
       about:
@@ -502,6 +510,7 @@ export const categorySlugs = {
   "Lawn Care": "lawn-care",
   "Remodeling": "remodeling",
   "Trash/Recycling": "trash-recycling",
+  "Wildlife/Pest": "wildlife-pest",
   "Handyman/Other": "handyman",
 } as const satisfies Record<Category, string>;
 
