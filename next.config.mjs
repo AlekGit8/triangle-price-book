@@ -27,7 +27,6 @@ const nextConfig = {
       "/how-it-works",
       "/about",
       "/contact",
-      "/donate",
       "/hvac",
       "/plumbing",
       "/electrical",

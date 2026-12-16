@@ -50,7 +50,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: "/contact", priority: 0.3 },
     { path: "/submit", priority: 0.7 },
     { path: "/check-quote", priority: 0.7 },
-    { path: "/donate", priority: 0.5 },
     { path: "/terms", priority: 0.3 },
     { path: "/privacy", priority: 0.3 },
   ];
